@@ -39,7 +39,7 @@ function obtenerUsuarioActual() {
     }
     
     // Incluir datos
-    include __DIR__ . '/datos.php';
+    include_once __DIR__ . '/datos.php';
     
     if (esAprendiz()) {
         return isset($aprendices[$_SESSION['usuario_id']]) ? $aprendices[$_SESSION['usuario_id']] : null;
@@ -55,7 +55,7 @@ function obtenerUsuarioActual() {
  */
 function iniciarSesion($documento, $password, $tipoUsuario) {
     // Incluir datos y hacer las variables globales disponibles
-    include __DIR__ . '/datos.php';
+    include_once __DIR__ . '/datos.php';
     
     if ($tipoUsuario === 'aprendiz') {
         foreach ($aprendices as $id => $aprendiz) {

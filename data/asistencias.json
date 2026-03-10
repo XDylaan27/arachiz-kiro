@@ -1,1 +1,30 @@
-[]
+[
+    {
+        "id": "asist_698b17ba08991",
+        "sesion_id": "sesion_698b1784b5c6d",
+        "documento": "1001234567",
+        "nombre": "Juan Pérez",
+        "ficha": "FAADB91",
+        "materia_id": "materia_698a8c7e0d2d1",
+        "materia_nombre": "backEND",
+        "instructor": "12345678",
+        "fecha": "2026-02-10",
+        "hora": "06:34:18",
+        "metodo": "manual",
+        "estado": "presente"
+    },
+    {
+        "id": "asist_698b1ff82b115",
+        "sesion_id": "sesion_698b1fbc88878",
+        "documento": "1001234567",
+        "nombre": "Juan Pérez",
+        "ficha": "FAADB91",
+        "materia_id": "materia_698b1a8ad0d36",
+        "materia_nombre": "frontEND",
+        "instructor": "12345678",
+        "fecha": "2026-02-10",
+        "hora": "07:09:28",
+        "metodo": "manual",
+        "estado": "presente"
+    }
+]

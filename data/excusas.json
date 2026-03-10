@@ -1,1 +1,39 @@
-[]
+[
+    {
+        "id": "excusa_698b17f00dc86",
+        "materia_id": "materia_698a8c7e0d2d1",
+        "materia_nombre": "backEND",
+        "instructor": "12345678",
+        "documento_aprendiz": "1001234567",
+        "nombre_aprendiz": "Juan Pérez",
+        "ficha": "FAADB91",
+        "fechas_falta": [
+            "2026-02-02"
+        ],
+        "motivo": "estaba tomando examenes de sangre",
+        "archivo": "",
+        "fecha_envio": "2026-02-10 06:35:12",
+        "estado": "aprobada",
+        "respuesta_instructor": "",
+        "fecha_respuesta": "2026-02-10 06:35:56"
+    },
+    {
+        "id": "excusa_698b1f493c144",
+        "materia_id": "materia_698b1d101fd40",
+        "materia_nombre": "cultura fisica",
+        "instructor": "12345678",
+        "documento_aprendiz": "1001234567",
+        "nombre_aprendiz": "Juan Pérez",
+        "ficha": "FAADB91",
+        "fechas_falta": [
+            "2026-02-04",
+            "2026-02-05"
+        ],
+        "motivo": "estaba en ortega",
+        "archivo": "698b1f493ae9d_1770725193.jpeg",
+        "fecha_envio": "2026-02-10 07:06:33",
+        "estado": "rechazada",
+        "respuesta_instructor": "eso no parece ortega porque hay mucho color",
+        "fecha_respuesta": "2026-02-10 07:07:22"
+    }
+]

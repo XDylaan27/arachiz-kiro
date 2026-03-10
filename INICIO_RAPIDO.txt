@@ -1,0 +1,164 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║     SISTEMA DE ASISTENCIA SENA V2 - INICIO RÁPIDO                  ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+✅ PROYECTO COMPLETADO Y FUNCIONAL
+
+═══════════════════════════════════════════════════════════════════════
+
+📋 PASOS PARA INICIAR:
+
+1. INSTALACIÓN
+   └─ Abre en tu navegador: http://localhost/asistencia-sena/install.php
+   └─ Sigue las instrucciones del instalador
+   └─ Se crearán automáticamente los usuarios de prueba
+
+2. VERIFICACIÓN (Opcional)
+   └─ Abre: http://localhost/asistencia-sena/verificar_sistema.php
+   └─ Revisa que todos los archivos estén correctos
+
+3. ACCEDER AL SISTEMA
+   └─ Abre: http://localhost/asistencia-sena/
+   └─ Automáticamente redirige a index_v2.php
+
+═══════════════════════════════════════════════════════════════════════
+
+🔐 CREDENCIALES DE PRUEBA:
+
+INSTRUCTORES:
+┌─────────────────────────────────────────────────────────────────┐
+│ Carlos Rodríguez                                                │
+│ Documento: 12345678                                             │
+│ Contraseña: instructor123                                       │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ María García                                                    │
+│ Documento: 87654321                                             │
+│ Contraseña: instructor456                                       │
+└─────────────────────────────────────────────────────────────────┘
+
+APRENDICES:
+┌─────────────────────────────────────────────────────────────────┐
+│ Juan Pérez                                                      │
+│ Documento: 1001234567                                           │
+│ Contraseña: aprendiz123                                         │
+└─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│ Ana López                                                       │
+│ Documento: 1001234568                                           │
+│ Contraseña: aprendiz456                                         │
+└─────────────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════════════════
+
+🎯 FLUJO RECOMENDADO PARA PROBAR:
+
+COMO INSTRUCTOR:
+1. Iniciar sesión con Carlos Rodríguez (12345678 / instructor123)
+2. Crear una nueva ficha
+3. Copiar el código de invitación para aprendices
+4. Agregar materias a la ficha (ej: Programación Web - Técnica)
+5. Crear el horario de la ficha
+6. Ir a "Mis Materias" y seleccionar una materia
+7. Iniciar sesión de asistencia
+8. Mostrar el código QR o manual
+
+COMO APRENDIZ:
+1. Iniciar sesión con Juan Pérez (1001234567 / aprendiz123)
+2. Unirse a la ficha con el código de invitación
+3. Ver las materias y el horario
+4. Ir a "Registrar Asistencia"
+5. Seleccionar la materia
+6. Escanear QR o ingresar código manual
+7. Enviar una excusa si es necesario
+
+═══════════════════════════════════════════════════════════════════════
+
+📁 ARCHIVOS IMPORTANTES:
+
+PRINCIPALES:
+- index_v2.php                      → Login/Registro
+- dashboard_aprendiz_v2.php         → Dashboard Aprendiz
+- dashboard_instructor_v2.php       → Dashboard Instructor
+- gestionar_ficha.php               → Crear/Unirse a Fichas
+- ver_ficha.php                     → Ver Detalles de Ficha
+- iniciar_sesion_asistencia.php     → Sesión de Asistencia
+- registrar_asistencia_aprendiz.php → Registro de Asistencia
+
+VERIFICACIÓN:
+- install.php                       → Instalador
+- verificar_sistema.php             → Verificación Completa
+- test_simple.php                   → Prueba Básica
+
+DOCUMENTACIÓN:
+- README.md                         → Documentación Completa
+- SISTEMA_V2_COMPLETO.md           → Resumen de Implementación
+- INICIO_RAPIDO.txt                → Este archivo
+
+═══════════════════════════════════════════════════════════════════════
+
+⚙️ CARACTERÍSTICAS IMPLEMENTADAS:
+
+✅ Sistema de fichas con administrador
+✅ Códigos de invitación únicos
+✅ Gestión de materias (técnicas/transversales)
+✅ Sistema de asistencia por sesión
+✅ Generación de códigos QR y manuales
+✅ Activación real de cámara
+✅ Registro manual por instructor
+✅ Sistema de excusas por materia
+✅ Múltiples fechas en excusas
+✅ Adjuntar archivos en excusas
+✅ Sistema de horarios con bloques fijos
+✅ Permisos de administrador
+✅ Dashboards personalizados
+✅ Estadísticas en tiempo real
+✅ Diseño responsivo
+
+═══════════════════════════════════════════════════════════════════════
+
+🔧 SOLUCIÓN DE PROBLEMAS:
+
+PROBLEMA: No puedo iniciar sesión
+SOLUCIÓN: Ejecuta install.php para crear los usuarios de prueba
+
+PROBLEMA: No puedo crear fichas
+SOLUCIÓN: Asegúrate de estar logueado como instructor
+
+PROBLEMA: La cámara no se activa
+SOLUCIÓN: 
+- Verifica permisos del navegador
+- Usa HTTPS o localhost
+- Usa el código manual como alternativa
+
+PROBLEMA: Error de permisos
+SOLUCIÓN: 
+- chmod 777 data/
+- chmod 777 uploads/
+
+═══════════════════════════════════════════════════════════════════════
+
+📞 SOPORTE:
+
+Para más información, consulta:
+- README.md (documentación completa)
+- SISTEMA_V2_COMPLETO.md (detalles de implementación)
+- verificar_sistema.php (verificación del sistema)
+
+═══════════════════════════════════════════════════════════════════════
+
+🎉 ¡SISTEMA LISTO PARA USAR!
+
+El proyecto está 100% completo y funcional.
+Todos los archivos han sido creados correctamente.
+No hay errores de sintaxis ni de diagnóstico.
+
+¡Disfruta del sistema!
+
+═══════════════════════════════════════════════════════════════════════
+
+Desarrollado con ❤️ para el SENA - Servicio Nacional de Aprendizaje

@@ -1,0 +1,84 @@
+[
+    {
+        "id": "materia_698a871be2f99",
+        "nombre": "backEND",
+        "documento_instructor": null,
+        "nombre_instructor": "Carlos Rodríguez",
+        "tipo": "tecnica",
+        "codigo_ficha": null,
+        "fecha_creacion": "2026-02-09 20:17:15",
+        "estado": "activa"
+    },
+    {
+        "id": "materia_698a8b03165ca",
+        "nombre": "backEND",
+        "documento_instructor": "12345678",
+        "instructor": "12345678",
+        "nombre_instructor": "Carlos Rodríguez",
+        "tipo": "tecnica",
+        "codigo_ficha": "FD313AD",
+        "ficha": "FD313AD",
+        "fecha_creacion": "2026-02-09 20:33:55",
+        "estado": "activa"
+    },
+    {
+        "id": "materia_698a8bfc3e939",
+        "nombre": "backEND",
+        "documento_instructor": "12345678",
+        "instructor": "12345678",
+        "nombre_instructor": "Carlos Rodríguez",
+        "tipo": "tecnica",
+        "codigo_ficha": "FBB65D2",
+        "ficha": "FBB65D2",
+        "fecha_creacion": "2026-02-09 20:38:04",
+        "estado": "activa"
+    },
+    {
+        "id": "materia_698a8c7e0d2d1",
+        "nombre": "backEND",
+        "documento_instructor": "12345678",
+        "instructor": "12345678",
+        "nombre_instructor": "Carlos Rodríguez",
+        "tipo": "tecnica",
+        "codigo_ficha": "FAADB91",
+        "ficha": "FAADB91",
+        "fecha_creacion": "2026-02-09 20:40:14",
+        "estado": "activa"
+    },
+    {
+        "id": "materia_698b1a8ad0d36",
+        "nombre": "frontEND",
+        "documento_instructor": "12345678",
+        "instructor": "12345678",
+        "nombre_instructor": "Carlos Rodríguez",
+        "tipo": "tecnica",
+        "codigo_ficha": "FAADB91",
+        "ficha": "FAADB91",
+        "fecha_creacion": "2026-02-10 06:46:18",
+        "estado": "activa"
+    },
+    {
+        "id": "materia_698b1d101fd40",
+        "nombre": "cultura fisica",
+        "documento_instructor": "12345678",
+        "instructor": "12345678",
+        "nombre_instructor": "Carlos Rodríguez",
+        "tipo": "transversal",
+        "codigo_ficha": "FAADB91",
+        "ficha": "FAADB91",
+        "fecha_creacion": "2026-02-10 06:57:04",
+        "estado": "activa"
+    },
+    {
+        "id": "materia_698b1da0965fb",
+        "nombre": "figma",
+        "documento_instructor": "111054321",
+        "instructor": "111054321",
+        "nombre_instructor": "Daniel Blandón",
+        "tipo": "transversal",
+        "codigo_ficha": "FAADB91",
+        "ficha": "FAADB91",
+        "fecha_creacion": "2026-02-10 06:59:28",
+        "estado": "activa"
+    }
+]

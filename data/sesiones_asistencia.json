@@ -1,0 +1,72 @@
+[
+    {
+        "id": "sesion_698a8e2021cb1",
+        "materia_id": "materia_698a8b03165ca",
+        "materia_nombre": "backEND",
+        "instructor": "12345678",
+        "ficha": "FD313AD",
+        "fecha": "2026-02-09",
+        "hora_inicio": "20:47:12",
+        "hora_fin": "20:51:35",
+        "codigo_qr": "2FED8C52",
+        "codigo_manual": "626588",
+        "estado": "cerrada",
+        "registros": []
+    },
+    {
+        "id": "sesion_698a9ae161824",
+        "materia_id": "materia_698a8c7e0d2d1",
+        "materia_nombre": "backEND",
+        "instructor": "12345678",
+        "ficha": "FAADB91",
+        "fecha": "2026-02-09",
+        "hora_inicio": "21:41:37",
+        "hora_fin": null,
+        "codigo_qr": "0FCCC396",
+        "codigo_manual": "082022",
+        "estado": "activa",
+        "registros": []
+    },
+    {
+        "id": "sesion_698b1784b5c6d",
+        "materia_id": "materia_698a8c7e0d2d1",
+        "materia_nombre": "backEND",
+        "instructor": "12345678",
+        "ficha": "FAADB91",
+        "fecha": "2026-02-10",
+        "hora_inicio": "06:33:24",
+        "hora_fin": "06:36:32",
+        "codigo_qr": "F040CEF0",
+        "codigo_manual": "024767",
+        "estado": "cerrada",
+        "registros": [
+            {
+                "documento": "1001234567",
+                "nombre": "Juan Pérez",
+                "hora_registro": "06:34:18",
+                "metodo": "manual"
+            }
+        ]
+    },
+    {
+        "id": "sesion_698b1fbc88878",
+        "materia_id": "materia_698b1a8ad0d36",
+        "materia_nombre": "frontEND",
+        "instructor": "12345678",
+        "ficha": "FAADB91",
+        "fecha": "2026-02-10",
+        "hora_inicio": "07:08:28",
+        "hora_fin": "07:10:26",
+        "codigo_qr": "A0163181",
+        "codigo_manual": "122587",
+        "estado": "cerrada",
+        "registros": [
+            {
+                "documento": "1001234567",
+                "nombre": "Juan Pérez",
+                "hora_registro": "07:09:28",
+                "metodo": "manual"
+            }
+        ]
+    }
+]

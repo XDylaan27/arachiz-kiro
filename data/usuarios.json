@@ -1,0 +1,31 @@
+[
+    {
+        "id": "user_698a7021c5385",
+        "documento": "12345678",
+        "password": "instructor123",
+        "nombre": "Carlos Rodríguez",
+        "tipo": "instructor",
+        "email": "carlos.rodriguez@sena.edu.co",
+        "fecha_registro": "2026-02-09 18:39:13"
+    },
+    {
+        "id": "user_698a7021c57cf",
+        "documento": "1001234567",
+        "password": "aprendiz123",
+        "nombre": "Juan Pérez",
+        "tipo": "aprendiz",
+        "email": "juan.perez@sena.edu.co",
+        "ficha": "FAADB91",
+        "fecha_registro": "2026-02-09 18:39:13"
+    },
+    {
+        "id": "user_698b1d5b55417",
+        "documento": "111054321",
+        "password": "instructor222",
+        "nombre": "Daniel Blandón",
+        "tipo": "instructor",
+        "email": "daniel@mail.com",
+        "ficha": null,
+        "fecha_registro": "2026-02-10 06:58:19"
+    }
+]

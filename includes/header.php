@@ -2,7 +2,7 @@
 /**
  * Header común para todas las páginas
  */
-include_once 'sesiones.php';
+// No incluir sesiones aquí, ya se incluyen en cada página
 ?>
 <!DOCTYPE html>
 <html lang="es">
@@ -18,48 +18,46 @@ include_once 'sesiones.php';
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
-                <img src="assets/media/logo-sena.png" alt="SENA" class="logo">
+                <div class="logo-placeholder">
+                    <span class="logo-text">SENA</span>
+                </div>
                 <span class="nav-title">Sistema de Asistencia</span>
             </div>
             
             <div class="nav-menu">
                 <?php if (esAprendiz()): ?>
-                    <a href="dashboard_aprendiz.php" class="nav-link">
+                    <a href="dashboard_aprendiz_v2.php" class="nav-link">
                         <span class="nav-icon">🏠</span>
                         Dashboard
                     </a>
-                    <a href="horario.php" class="nav-link">
+                    <a href="horario_aprendiz.php" class="nav-link">
                         <span class="nav-icon">📅</span>
                         Mi Horario
                     </a>
-                    <a href="asistencia.php" class="nav-link">
-                        <span class="nav-icon">✅</span>
-                        Registrar Asistencia
+                    <a href="mis_materias.php" class="nav-link">
+                        <span class="nav-icon">📚</span>
+                        Mis Materias
                     </a>
-                    <a href="excusas.php" class="nav-link">
+                    <a href="mis_excusas.php" class="nav-link">
                         <span class="nav-icon">📝</span>
                         Mis Excusas
                     </a>
                 <?php elseif (esInstructor()): ?>
-                    <a href="dashboard_instructor.php" class="nav-link">
+                    <a href="dashboard_instructor_v2.php" class="nav-link">
                         <span class="nav-icon">🏠</span>
                         Dashboard
                     </a>
-                    <a href="fichas.php" class="nav-link">
+                    <a href="mis_fichas.php" class="nav-link">
                         <span class="nav-icon">👥</span>
                         Mis Fichas
                     </a>
-                    <a href="aprendices.php" class="nav-link">
-                        <span class="nav-icon">🎓</span>
-                        Aprendices
+                    <a href="mis_materias_instructor.php" class="nav-link">
+                        <span class="nav-icon">📚</span>
+                        Mis Materias
                     </a>
-                    <a href="asistencia.php" class="nav-link">
-                        <span class="nav-icon">📊</span>
-                        Asistencias
-                    </a>
-                    <a href="excusas.php" class="nav-link">
-                        <span class="nav-icon">📋</span>
-                        Excusas
+                    <a href="horario_instructor.php" class="nav-link">
+                        <span class="nav-icon">📅</span>
+                        Horario
                     </a>
                 <?php endif; ?>
             </div>

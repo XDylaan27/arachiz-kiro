@@ -1,0 +1,25 @@
+[
+    {
+        "ficha": "FAADB91",
+        "horario": {
+            "lunes": [
+                {
+                    "materia_id": "materia_698a8c7e0d2d1",
+                    "hora": "06:00-08:45"
+                },
+                {
+                    "materia_id": "materia_698b1a8ad0d36",
+                    "hora": "09:15-12:00"
+                }
+            ],
+            "martes": [
+                {
+                    "materia_id": "materia_698b1a8ad0d36",
+                    "hora": "06:00-08:45"
+                }
+            ]
+        },
+        "fecha_creacion": "2026-02-09 21:23:57",
+        "fecha_actualizacion": "2026-02-10 06:50:06"
+    }
+]

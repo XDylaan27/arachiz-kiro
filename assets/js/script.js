@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', function() {
     /**
      * Mostrar notificación temporal
      */
-    function mostrarNotificacion(mensaje, tipo = 'info') {
+    window.mostrarNotificacion = function(mensaje, tipo = 'info') {
         const notificacion = document.createElement('div');
         notificacion.className = `notificacion notificacion-${tipo}`;
         notificacion.innerHTML = `
@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 notificacion.remove();
             }
         }, 5000);
-    }
+    };
     
     /**
      * Obtener icono según tipo de notificación
